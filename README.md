@@ -1,6 +1,5 @@
 # gha-lint
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/Trysac/u084-gha-lint.svg)](https://pkg.go.dev/github.com/Trysac/u084-gha-lint)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u084-gha-lint/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u084-gha-lint/actions/workflows/ci.yml)
 
