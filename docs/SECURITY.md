@@ -10,7 +10,7 @@ Defended:
 - **Alias expansion in YAML**: go-yaml's alias expansion guard applies to parsing.
 - **Symlinks during directory scans**: the CLI default scan does not follow symlinks.
 - **Untrusted input**: callers may pass hostile strings. The library validates input and returns explicit errors; it does not panic on input.
-- **Supply chain**: the only dependency outside the standard library is `go.yaml.in/yaml/v3` (v3.0.4). Mitigations: `go.sum` verification, `govulncheck` in the local gates, Dependabot weekly updates, actions pinned by commit SHA, minimal workflow permissions.
+- **Supply chain**: the only dependency outside the standard library is `go.yaml.in/yaml/v3` (v3.0.4). Mitigations: `go.sum` verification, `govulncheck` in the local gates, actions pinned by commit SHA, minimal workflow permissions.
 - **Leaked secrets**: `gitleaks` runs in the local gates and in CI; `.env` files are git-ignored.
 
 Not defended:
